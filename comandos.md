@@ -10,3 +10,15 @@
 -> Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.  
  ls -d *main*.java | wc -l
 
+
+(i) qual a função do comando history;  
+listar todos os comandos utilizados no terminal, desde que o mesmo foi aberto.  
+
+(ii) qual o utilitário empregado para exibir a documentação de determinado comando?  
+  help comando
+
+(iii) qual a função do utilitário ou comando rsync?  
+  O comando rsync tem a função de realizar a transferência de arquivos entre diretórios.  
+
+(iv) qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?
+  tail nomedoarquivo.type
