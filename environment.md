@@ -11,7 +11,7 @@
 (iii) Ferramentas de Teste:
  -> Java: JUnit  
  -> C#: NUnit  
- -> JavaScript: jQuery  
+ -> JavaScript: QUnit  
  -> Swift: Cocoa Touch Frameworks  
  -> Ferramenta para gerenciamento de pacotes (Package Managers)  
 
