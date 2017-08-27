@@ -13,7 +13,6 @@
  -> C#: NUnit  
  -> JavaScript: QUnit  
  -> Swift: Cocoa Touch Frameworks  
- -> Ferramenta para gerenciamento de pacotes (Package Managers)  
 
 (iv) Ferramentas Gerenciadoras de Pacote:  
  -> Java: [Maven](maven.apache.org)  
