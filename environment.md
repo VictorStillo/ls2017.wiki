@@ -16,7 +16,7 @@
  -> Ferramenta para gerenciamento de pacotes (Package Managers)  
 
 (iv) Ferramentas Gerenciadoras de Pacote:  
- -> Java: [Maven](maven.apache.org)
- -> C#: [NuGet](nuget.org)
+ -> Java: [Maven](maven.apache.org)  
+ -> C#: [NuGet](nuget.org)  
  -> JavaScript: [Bower](bower.io)  
- -> Swift: [Swift Package Manager](https://swift.org/package-manager/)
+ -> Swift: [Swift Package Manager](https://swift.org/package-manager/)  
