@@ -24,6 +24,10 @@ Assim como a Google Cloud Plataform funciona como um servidor em nuvem, para arm
 é uma plataforma de serviços em nuvem, que permite ao desenvolver, selecionar e integrar alguns serviços de maneira mais rápida, facilitando o desenvolvimento de software e evitando que o desenvolvedor se preocupe com detalhes de infraestrutura, estão inclusos os provedores de infraestrutura(Azure, AWS e Google Cloud Plataform), ferramentas de container(Docker e Rocket) entre outras ferramentas para bom desenvolvimento e garantia de escalabilidade de um software.  
 
 -> Firebase  
+É uma solução provida pelo Google que facilita o uso de banco de dados para aplicações móveis e web, integrando Banco de Dados com autenticação de usuários, poupando o trabalho do desenvolver de criar completamente essas estruturas, além disso o firebase automatiza a produção de dados e estatísticas sobre usuários e dados do seu software.  
 
--> logz.io
--> Jenkins
+-> logz.io  
+Solução em administração de logs, que registra, analisa e armazena as informações de log de um software, facilitando a análise de dados, utilizando ferramentas de machine learning e insights provê dashboards sobre os seus dados permitindo uma análise mais detalhada.  
+
+-> Jenkins  
+Ferramenta de integração contínua permite que a compilação e execução de testes de maneira automatizada de acordo com o envio dos commits de cada desenvolvedor, assim não é necessário parar o desenvolvimento e aguardar pela compilação para depois rodar as ferramentas de testes. De acordo com as falhas os desenvolvedores são alertados para realizar correções.
