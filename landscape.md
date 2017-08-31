@@ -31,3 +31,33 @@ Solução em administração de logs, que registra, analisa e armazena as inform
 
 -> Jenkins  
 Ferramenta de integração contínua permite que a compilação e execução de testes de maneira automatizada de acordo com o envio dos commits de cada desenvolvedor, assim não é necessário parar o desenvolvimento e aguardar pela compilação para depois rodar as ferramentas de testes. De acordo com as falhas os desenvolvedores são alertados para realizar correções.
+
+
+(d) (e) (f)  
+##App Definition & Development  
+####Database & Data Warehouse  
+-> MongoDB
+#### Streaming  
+-> Storm  
+#### SCM  
+-> GitHub  
+#### Registry Services  
+-> Google Registry  
+#### Application Definition  
+-> Docker Compose  
+
+## Orchestration & Management
+#### Scheduling & Orchestration  
+-> Kubernetes  
+#### Coordination & Service Discovery
+-> CoreDNS  
+#### Service Management
+-> DATAWIRE  
+
+## Runtime  
+#### Cloud-Native Storage  
+-> StorageOS
+#### Container Runtime  
+-> rkt
+#### Cloud-Native Network  
+-> vmware NSX
